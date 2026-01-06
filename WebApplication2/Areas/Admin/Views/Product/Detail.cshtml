@@ -1,0 +1,28 @@
+﻿@model DetailProductVM
+
+<div class="col-lg-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+
+            <h4 class="card-title">Product Detail</h4>
+
+            <p><b>Name:</b> @Model.Name</p>
+            <p><b>Price:</b> @Model.Price</p>
+            <p><b>Category:</b> @Model.CategoryName</p>
+            <p><b>Description:</b> @Model.Description</p>
+
+            <div class="d-flex flex-wrap gap-3">
+                @foreach (var img in Model.Images)
+                {
+                    <img src="~/img/@img" width="150" />
+                }
+            </div>
+
+            <br />
+            <a asp-action="Index" class="btn btn-secondary btn-rounded">
+                Back
+            </a>
+
+        </div>
+    </div>
+</div>

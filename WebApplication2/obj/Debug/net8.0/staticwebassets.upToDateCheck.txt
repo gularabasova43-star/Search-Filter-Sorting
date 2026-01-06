@@ -1,0 +1,388 @@
+wwwroot\admin\.gitignore
+wwwroot\admin\CHANGELOG.md
+wwwroot\admin\css\maps\style.css.map
+wwwroot\admin\css\style.css
+wwwroot\admin\documentation\documentation.html
+wwwroot\admin\fonts\Roboto\Roboto-Black.eot
+wwwroot\admin\fonts\Roboto\Roboto-Black.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Black.woff
+wwwroot\admin\fonts\Roboto\Roboto-Black.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Bold.eot
+wwwroot\admin\fonts\Roboto\Roboto-Bold.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Bold.woff
+wwwroot\admin\fonts\Roboto\Roboto-Bold.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Light.eot
+wwwroot\admin\fonts\Roboto\Roboto-Light.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Light.woff
+wwwroot\admin\fonts\Roboto\Roboto-Light.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Medium.eot
+wwwroot\admin\fonts\Roboto\Roboto-Medium.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Medium.woff
+wwwroot\admin\fonts\Roboto\Roboto-Medium.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Regular.eot
+wwwroot\admin\fonts\Roboto\Roboto-Regular.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Regular.woff
+wwwroot\admin\fonts\Roboto\Roboto-Regular.woff2
+wwwroot\admin\gulpfile.js
+wwwroot\admin\images\auth\lockscreen-bg.jpg
+wwwroot\admin\images\auth\login-bg.jpg
+wwwroot\admin\images\auth\register-bg.jpg
+wwwroot\admin\images\faces\face1.jpg
+wwwroot\admin\images\faces\face10.jpg
+wwwroot\admin\images\faces\face11.jpg
+wwwroot\admin\images\faces\face12.jpg
+wwwroot\admin\images\faces\face13.jpg
+wwwroot\admin\images\faces\face14.jpg
+wwwroot\admin\images\faces\face15.jpg
+wwwroot\admin\images\faces\face16.jpg
+wwwroot\admin\images\faces\face17.jpg
+wwwroot\admin\images\faces\face18.jpg
+wwwroot\admin\images\faces\face19.jpg
+wwwroot\admin\images\faces\face2.jpg
+wwwroot\admin\images\faces\face20.jpg
+wwwroot\admin\images\faces\face21.jpg
+wwwroot\admin\images\faces\face22.jpg
+wwwroot\admin\images\faces\face23.jpg
+wwwroot\admin\images\faces\face24.jpg
+wwwroot\admin\images\faces\face25.jpg
+wwwroot\admin\images\faces\face26.jpg
+wwwroot\admin\images\faces\face27.jpg
+wwwroot\admin\images\faces\face3.jpg
+wwwroot\admin\images\faces\face4.jpg
+wwwroot\admin\images\faces\face5.jpg
+wwwroot\admin\images\faces\face6.jpg
+wwwroot\admin\images\faces\face7.jpg
+wwwroot\admin\images\faces\face8.jpg
+wwwroot\admin\images\faces\face9.jpg
+wwwroot\admin\images\favicon.png
+wwwroot\admin\images\logo-mini.svg
+wwwroot\admin\images\logo.svg
+wwwroot\admin\js\chart.js
+wwwroot\admin\js\Chart.min.js
+wwwroot\admin\js\dashboard.js
+wwwroot\admin\js\data-table.js
+wwwroot\admin\js\dataTables.bootstrap4.js
+wwwroot\admin\js\documentation.js
+wwwroot\admin\js\file-upload.js
+wwwroot\admin\js\hoverable-collapse.js
+wwwroot\admin\js\jquery.dataTables.js
+wwwroot\admin\js\off-canvas.js
+wwwroot\admin\js\tabs.js
+wwwroot\admin\js\template.js
+wwwroot\admin\package.json
+wwwroot\admin\pages\charts\chartjs.html
+wwwroot\admin\pages\forms\basic_elements.html
+wwwroot\admin\pages\icons\mdi.html
+wwwroot\admin\pages\samples\lock-screen.html
+wwwroot\admin\pages\samples\login-2.html
+wwwroot\admin\pages\samples\login.html
+wwwroot\admin\pages\samples\register-2.html
+wwwroot\admin\pages\samples\register.html
+wwwroot\admin\pages\tables\basic-table.html
+wwwroot\admin\pages\ui-features\buttons.html
+wwwroot\admin\pages\ui-features\typography.html
+wwwroot\admin\partials\_footer.html
+wwwroot\admin\partials\_navbar.html
+wwwroot\admin\partials\_settings-panel.html
+wwwroot\admin\partials\_sidebar.html
+wwwroot\admin\preview.png
+wwwroot\admin\README.md
+wwwroot\admin\scss\components\plugin-overrides\_data-tables.scss
+wwwroot\admin\scss\components\_badges.scss
+wwwroot\admin\scss\components\_bootstrap-progress.scss
+wwwroot\admin\scss\components\_buttons.scss
+wwwroot\admin\scss\components\_cards.scss
+wwwroot\admin\scss\components\_checkbox-radio.scss
+wwwroot\admin\scss\components\_dropdown.scss
+wwwroot\admin\scss\components\_forms.scss
+wwwroot\admin\scss\components\_icons.scss
+wwwroot\admin\scss\components\_lists.scss
+wwwroot\admin\scss\components\_tables.scss
+wwwroot\admin\scss\landing-screens\_auth.scss
+wwwroot\admin\scss\mixins\_animation.scss
+wwwroot\admin\scss\mixins\_badges.scss
+wwwroot\admin\scss\mixins\_blockqoute.scss
+wwwroot\admin\scss\mixins\_buttons.scss
+wwwroot\admin\scss\mixins\_cards.scss
+wwwroot\admin\scss\mixins\_misc.scss
+wwwroot\admin\scss\style.scss
+wwwroot\admin\scss\_background.scss
+wwwroot\admin\scss\_demo.scss
+wwwroot\admin\scss\_fonts.scss
+wwwroot\admin\scss\_footer.scss
+wwwroot\admin\scss\_functions.scss
+wwwroot\admin\scss\_layouts.scss
+wwwroot\admin\scss\_misc.scss
+wwwroot\admin\scss\_navbar.scss
+wwwroot\admin\scss\_reset.scss
+wwwroot\admin\scss\_sidebar.scss
+wwwroot\admin\scss\_typography.scss
+wwwroot\admin\scss\_utilities.scss
+wwwroot\admin\scss\_variables.scss
+wwwroot\admin\scss\_vertical-wrapper.scss
+wwwroot\admin\vendors\base\vendor.bundle.base.css
+wwwroot\admin\vendors\base\vendor.bundle.base.js
+wwwroot\admin\vendors\chart.js\Chart.min.js
+wwwroot\admin\vendors\datatables.net-bs4\dataTables.bootstrap4.css
+wwwroot\admin\vendors\datatables.net-bs4\dataTables.bootstrap4.js
+wwwroot\admin\vendors\datatables.net\jquery.dataTables.js
+wwwroot\admin\vendors\mdi\css\materialdesignicons.min.css
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.eot
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.svg
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.ttf
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.woff
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.woff2
+wwwroot\css\style.css
+wwwroot\css\style.css.map
+wwwroot\favicon.ico
+wwwroot\img\092060c9-99cb-4537-b10b-61d9042f610e_images (1).jfif
+wwwroot\img\0ed0ad5b-63fa-4a5b-a4c9-7e662f90e2ca_images (3).jfif
+wwwroot\img\10a7ffda-764e-4a53-ad21-02f746156641_images (2).jfif
+wwwroot\img\19abd5ed-b82e-4ca3-ab48-4897cd41cf14_download (6).jfif
+wwwroot\img\23ab4fc2-a252-4c89-a858-fa48dc25044b_download (5).jfif
+wwwroot\img\275bba7a-f2c9-436a-8c5b-eaf2cfdab80b_download (5).jfif
+wwwroot\img\294f6deb-945a-48e4-9c90-5d51a18bc25b_images (3).jfif
+wwwroot\img\2b5cc307-da90-4dff-8ba9-fe9c4196c632_download (7).jfif
+wwwroot\img\313030ba-29eb-4e31-88ae-23884e1a8dd6_images (2).jfif
+wwwroot\img\32861ab3-621e-4a37-8f39-4742acbb58e1_download (5).jfif
+wwwroot\img\38d4f48b-a700-4a7b-a521-92ec6079e29f_images (3).jfif
+wwwroot\img\4174a528-4add-4471-9515-f605117c4b7c_images (3).jfif
+wwwroot\img\438df42d-34a6-4640-89b5-1147c18f899a_images (3).jfif
+wwwroot\img\4967f49f-2a55-4d90-a6d1-5fba9bdb22fa_images (3).jfif
+wwwroot\img\4a533351-3268-4a7b-8043-9e144e84fbec_images (1).jfif
+wwwroot\img\4b6dcb27-aaae-45c1-bda7-7acdc9bcaf86_download (5).jfif
+wwwroot\img\57b848fd-19d4-449e-a751-4ae429bfe4b6_images (2).jfif
+wwwroot\img\6023a921-93d1-474f-9eb2-fbd36c537c74_download (6).jfif
+wwwroot\img\6083b6c7-9946-4692-8eb1-e52de68570b5_download (6).jfif
+wwwroot\img\655b504e-3924-4196-93bd-2067f208a06a_c97e7175541195140b5b95ecb812e724.jpg
+wwwroot\img\698bc196-d387-4216-97f6-bbec05a9973e_images (3).jfif
+wwwroot\img\6efa6585-5cf2-43ba-a40f-fba0de02eea0_images (3).jfif
+wwwroot\img\7045966f-1418-4522-9014-fbe0620c51ac_download (6).jfif
+wwwroot\img\74737427-2d1d-4fd8-9b5a-b2333d6700b5_images.jfif
+wwwroot\img\7589dcc2-2527-429f-a918-6fd0796df68e_download (5).jfif
+wwwroot\img\782da4eb-0db6-4917-b55c-0bca6a2bf56c_images (2).jfif
+wwwroot\img\79adecac-08fc-4b4a-a7e9-ce6e8694ec29_download (5).jfif
+wwwroot\img\7b4ad05b-4622-48f8-b64c-bc0912ab8e19_download (6).jfif
+wwwroot\img\832b7810-1851-49c6-bad7-ef6f493c2458_images (3).jfif
+wwwroot\img\8722ec85-5a5c-4ec3-91c6-95e099ca5654_download (7).jfif
+wwwroot\img\8ca21eee-947d-4f99-87a7-2003f0e45f8f_download (7).jfif
+wwwroot\img\90e0f4c9-e433-4b6d-83c1-b91cac48fe52_images (1).jfif
+wwwroot\img\a5cdca80-2dfd-48ff-a1e8-61eff3d2c279_images (2).jfif
+wwwroot\img\a7111040-6c5a-448a-9353-d41558771ed0_images (3).jfif
+wwwroot\img\a8cc1b94-8bb0-4981-8bf2-2c6d9b1a9635_download (7).jfif
+wwwroot\img\b09018b2-c696-42da-befd-2a8bb8549ce4_images (2).jfif
+wwwroot\img\b0b0b14f-d152-4d05-a9f1-c51a0ea12ccf_download (6).jfif
+wwwroot\img\bee5ec4f-305f-4307-8b6a-5270df1cd00b_images (2).jfif
+wwwroot\img\blog-feature-img-1.jpg
+wwwroot\img\blog-feature-img-3.jpg
+wwwroot\img\blog-feature-img-4.jpg
+wwwroot\img\c842e54b-b7c1-48f3-95af-7a8ccbc615a1_download (5).jfif
+wwwroot\img\cf657cfb-dae6-4285-b69b-f04be662a078_images - Kopya.jfif
+wwwroot\img\cf660d38-c96e-4ca4-86fb-ff2bd94eb21a_images (3).jfif
+wwwroot\img\cfbed2f7-cc22-471d-903a-ffb28137105e_images (2).jfif
+wwwroot\img\d32e251a-ee57-42a8-a81c-ad79213205c5_images (2).jfif
+wwwroot\img\d8123405-e992-4bdf-bc0b-e3d2390970bd_download (7).jfif
+wwwroot\img\dbc41bf6-2285-473d-b59c-0a422d58ba5d_download (6).jfif
+wwwroot\img\e0830622-3a1a-4a08-8f78-a40c7537299b_images.jfif
+wwwroot\img\e1a97d72-adef-4185-85f8-13be56a3ef3c_images (3).jfif
+wwwroot\img\e43bfc37-5813-4f09-9053-ed0738d838e6_images (1).jfif
+wwwroot\img\ec8e1a6d-402a-459b-aaf2-a960798b4ad8_download (5).jfif
+wwwroot\img\favicon.png
+wwwroot\img\fb13cb46-8e34-471b-be31-bb679ca456be_download (7).jfif
+wwwroot\img\footer-bottom-1.png
+wwwroot\img\h1-custom-icon.png
+wwwroot\img\h2-sign-img.png
+wwwroot\img\h3-background-img.jpg
+wwwroot\img\h3-slider-background-2.jpg
+wwwroot\img\h3-slider-background-3.jpg
+wwwroot\img\h3-slider-background.jpg
+wwwroot\img\h3-team-img-1.png
+wwwroot\img\h3-team-img-2.png
+wwwroot\img\h3-team-img-3.png
+wwwroot\img\h3-team-img-4.png
+wwwroot\img\h3-video-img.jpg
+wwwroot\img\instagram1.jpg
+wwwroot\img\instagram2.jpg
+wwwroot\img\instagram3.jpg
+wwwroot\img\instagram4.jpg
+wwwroot\img\instagram5.jpg
+wwwroot\img\instagram6.jpg
+wwwroot\img\instagram7.jpg
+wwwroot\img\instagram8.jpg
+wwwroot\img\logo.png
+wwwroot\img\shop-10-img.jpg
+wwwroot\img\shop-11-img.jpg
+wwwroot\img\shop-12-img.jpg
+wwwroot\img\shop-13-img.jpg
+wwwroot\img\shop-8-img.jpg
+wwwroot\img\shop-9-img.jpg
+wwwroot\img\shop-category-img-1.jpg
+wwwroot\img\shop-category-img-2.jpg
+wwwroot\img\shop-category-img-3.jpg
+wwwroot\img\shop-category-img-4.jpg
+wwwroot\img\shop-category-img-5.jpg
+wwwroot\img\shop-category-img-6.jpg
+wwwroot\img\testimonial-img-1.png
+wwwroot\img\testimonial-img-2.png
+wwwroot\js\custom.js
+wwwroot\js\script.js
+wwwroot\owlcarousel\owl.carousel.min.css
+wwwroot\owlcarousel\owl.carousel.min.js
+wwwroot\owlcarousel\owl.theme.default.min.css
+wwwroot\sass\lib\_common.scss
+wwwroot\sass\lib\_mixins.scss
+wwwroot\sass\lib\_varibales.scss
+wwwroot\sass\sections\_about.scss
+wwwroot\sass\sections\_accordion.scss
+wwwroot\sass\sections\_blog.scss
+wwwroot\sass\sections\_experts.scss
+wwwroot\sass\sections\_footer.scss
+wwwroot\sass\sections\_header.scss
+wwwroot\sass\sections\_instagram.scss
+wwwroot\sass\sections\_product-list.scss
+wwwroot\sass\sections\_product.scss
+wwwroot\sass\sections\_progress.scss
+wwwroot\sass\sections\_say.scss
+wwwroot\sass\sections\_shop-list.scss
+wwwroot\sass\sections\_slider.scss
+wwwroot\sass\sections\_subscribe.scss
+wwwroot\sass\sections\_tab.scss
+wwwroot\sass\style.scss
+wwwroot\shop\css\bootstrap.min.css
+wwwroot\shop\css\style.css
+wwwroot\shop\img\avatar.jpg
+wwwroot\shop\img\baner-1.png
+wwwroot\shop\img\banner-fruits.jpg
+wwwroot\shop\img\best-product-1.jpg
+wwwroot\shop\img\best-product-2.jpg
+wwwroot\shop\img\best-product-3.jpg
+wwwroot\shop\img\best-product-4.jpg
+wwwroot\shop\img\best-product-5.jpg
+wwwroot\shop\img\best-product-6.jpg
+wwwroot\shop\img\cart-page-header-img.jpg
+wwwroot\shop\img\featur-1.jpg
+wwwroot\shop\img\featur-2.jpg
+wwwroot\shop\img\featur-3.jpg
+wwwroot\shop\img\fruite-item-1.jpg
+wwwroot\shop\img\fruite-item-2.jpg
+wwwroot\shop\img\fruite-item-3.jpg
+wwwroot\shop\img\fruite-item-4.jpg
+wwwroot\shop\img\fruite-item-5.jpg
+wwwroot\shop\img\fruite-item-6.jpg
+wwwroot\shop\img\hero-img-1.png
+wwwroot\shop\img\hero-img-2.jpg
+wwwroot\shop\img\hero-img.jpg
+wwwroot\shop\img\payment.png
+wwwroot\shop\img\single-item.jpg
+wwwroot\shop\img\testimonial-1.jpg
+wwwroot\shop\img\vegetable-item-1.jpg
+wwwroot\shop\img\vegetable-item-2.jpg
+wwwroot\shop\img\vegetable-item-3.png
+wwwroot\shop\img\vegetable-item-4.jpg
+wwwroot\shop\img\vegetable-item-5.jpg
+wwwroot\shop\img\vegetable-item-6.jpg
+wwwroot\shop\js\main.js
+wwwroot\shop\lib\easing\easing.js
+wwwroot\shop\lib\easing\easing.min.js
+wwwroot\shop\lib\lightbox\css\lightbox.min.css
+wwwroot\shop\lib\lightbox\images\close.png
+wwwroot\shop\lib\lightbox\images\loading.gif
+wwwroot\shop\lib\lightbox\images\next.png
+wwwroot\shop\lib\lightbox\images\prev.png
+wwwroot\shop\lib\lightbox\js\lightbox.min.js
+wwwroot\shop\lib\owlcarousel\assets\ajax-loader.gif
+wwwroot\shop\lib\owlcarousel\assets\owl.carousel.css
+wwwroot\shop\lib\owlcarousel\assets\owl.carousel.min.css
+wwwroot\shop\lib\owlcarousel\assets\owl.theme.default.css
+wwwroot\shop\lib\owlcarousel\assets\owl.theme.default.min.css
+wwwroot\shop\lib\owlcarousel\assets\owl.theme.green.css
+wwwroot\shop\lib\owlcarousel\assets\owl.theme.green.min.css
+wwwroot\shop\lib\owlcarousel\assets\owl.video.play.png
+wwwroot\shop\lib\owlcarousel\LICENSE
+wwwroot\shop\lib\owlcarousel\owl.carousel.js
+wwwroot\shop\lib\owlcarousel\owl.carousel.min.js
+wwwroot\shop\lib\waypoints\links.php
+wwwroot\shop\lib\waypoints\waypoints.min.js
+wwwroot\shop\scss\bootstrap.scss
+wwwroot\shop\scss\bootstrap\scss\bootstrap-grid.scss
+wwwroot\shop\scss\bootstrap\scss\bootstrap-reboot.scss
+wwwroot\shop\scss\bootstrap\scss\bootstrap-utilities.scss
+wwwroot\shop\scss\bootstrap\scss\bootstrap.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_floating-labels.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_form-check.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_form-control.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_form-range.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_form-select.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_form-text.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_input-group.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_labels.scss
+wwwroot\shop\scss\bootstrap\scss\forms\_validation.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_clearfix.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_colored-links.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_position.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_ratio.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_stretched-link.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_text-truncation.scss
+wwwroot\shop\scss\bootstrap\scss\helpers\_visually-hidden.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_alert.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_border-radius.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_box-shadow.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_breakpoints.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_buttons.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_caret.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_clearfix.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_color-scheme.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_container.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_deprecate.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_forms.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_gradients.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_grid.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_image.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_list-group.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_lists.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_pagination.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_reset-text.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_resize.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_table-variants.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_text-truncate.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_transition.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_utilities.scss
+wwwroot\shop\scss\bootstrap\scss\mixins\_visually-hidden.scss
+wwwroot\shop\scss\bootstrap\scss\utilities\_api.scss
+wwwroot\shop\scss\bootstrap\scss\vendor\_rfs.scss
+wwwroot\shop\scss\bootstrap\scss\_accordion.scss
+wwwroot\shop\scss\bootstrap\scss\_alert.scss
+wwwroot\shop\scss\bootstrap\scss\_badge.scss
+wwwroot\shop\scss\bootstrap\scss\_breadcrumb.scss
+wwwroot\shop\scss\bootstrap\scss\_button-group.scss
+wwwroot\shop\scss\bootstrap\scss\_buttons.scss
+wwwroot\shop\scss\bootstrap\scss\_card.scss
+wwwroot\shop\scss\bootstrap\scss\_carousel.scss
+wwwroot\shop\scss\bootstrap\scss\_close.scss
+wwwroot\shop\scss\bootstrap\scss\_containers.scss
+wwwroot\shop\scss\bootstrap\scss\_dropdown.scss
+wwwroot\shop\scss\bootstrap\scss\_forms.scss
+wwwroot\shop\scss\bootstrap\scss\_functions.scss
+wwwroot\shop\scss\bootstrap\scss\_grid.scss
+wwwroot\shop\scss\bootstrap\scss\_helpers.scss
+wwwroot\shop\scss\bootstrap\scss\_images.scss
+wwwroot\shop\scss\bootstrap\scss\_list-group.scss
+wwwroot\shop\scss\bootstrap\scss\_mixins.scss
+wwwroot\shop\scss\bootstrap\scss\_modal.scss
+wwwroot\shop\scss\bootstrap\scss\_nav.scss
+wwwroot\shop\scss\bootstrap\scss\_navbar.scss
+wwwroot\shop\scss\bootstrap\scss\_offcanvas.scss
+wwwroot\shop\scss\bootstrap\scss\_pagination.scss
+wwwroot\shop\scss\bootstrap\scss\_popover.scss
+wwwroot\shop\scss\bootstrap\scss\_progress.scss
+wwwroot\shop\scss\bootstrap\scss\_reboot.scss
+wwwroot\shop\scss\bootstrap\scss\_root.scss
+wwwroot\shop\scss\bootstrap\scss\_spinners.scss
+wwwroot\shop\scss\bootstrap\scss\_tables.scss
+wwwroot\shop\scss\bootstrap\scss\_toasts.scss
+wwwroot\shop\scss\bootstrap\scss\_tooltip.scss
+wwwroot\shop\scss\bootstrap\scss\_transitions.scss
+wwwroot\shop\scss\bootstrap\scss\_type.scss
+wwwroot\shop\scss\bootstrap\scss\_utilities.scss
+wwwroot\shop\scss\bootstrap\scss\_variables.scss
+wwwroot\shop\js\custom.js

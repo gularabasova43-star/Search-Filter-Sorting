@@ -1,0 +1,21 @@
+﻿@model CreateCategoryVM
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Category Create</h4>
+            <p class="card-description">
+                Basic form elements
+            </p>
+            <form class="forms-sample"  method="post">
+                <div class="form-group">
+                    <label for="exampleInputName1">Name</label>
+                    <input asp-for="Name" type="text" class="form-control" id="exampleInputName1" placeholder="Name">
+               <span class="text-danger" asp-validation-for="Name"> </span>
+                </div>
+        
+                <button class="btn btn-primary mr-2">Submit</button>
+                <a class="btn btn-light" asp-action="Index">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
